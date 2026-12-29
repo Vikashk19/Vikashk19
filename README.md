@@ -2,11 +2,11 @@
 
 **Data Analyst | Reporting & Insights | Excel, Google Sheets, SQL, Power BI & Python**
 
-BCA graduate with **2+ years of hands-on experience** in quality assurance, data analysis, and reporting (`Sutherland Global Services`). I build clear dashboards, run ad-hoc queries, and automate structured reporting pipelines—every project below includes real deliverables, datasets, scripts, or notebooks.
+BCA graduate with **2+ years of hands-on experience** in quality assurance, data analysis, and reporting (previously at `Sutherland Global Services`). I build clear dashboards, run ad-hoc queries, and automate structured reporting pipelines—every project below includes real deliverables, datasets, scripts, or notebooks.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-vikashk19.github.io-1a7360?style=flat-square&logo=googlechrome&logoColor=white)](https://vikashk19.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vikash%20Kumar-1a7360?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikash-kumar-459819273/)
-[![Email](https://img.shields.io/badge/Email-vikashk.rawat19%40outlook.com-1a7360?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:vikashk.rawat19@outlook.com)
+[![Email](https://img.shields.io/badge/Email-vikashk.rawat19%40gmail.com-1a7360?style=flat-square&logo=gmail&logoColor=white)](mailto:vikashk.rawat19@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Gurgaon%2C%20India-141619?style=flat-square)](https://vikashk19.github.io/)
 
 ---
@@ -46,4 +46,4 @@ BCA graduate with **2+ years of hands-on experience** in quality assurance, data
 
 ---
 
-💬 **Open to Data Analyst & Reporting opportunities** — feel free to reach out on [LinkedIn](https://www.linkedin.com/in/vikash-kumar-459819273/) or via [vikashk.rawat19@outlook.com](mailto:vikashk.rawat19@outlook.com).
+💬 **Open to Data Analyst & Reporting opportunities** — feel free to reach out on [LinkedIn](https://www.linkedin.com/in/vikash-kumar-459819273/) or via [vikashk.rawat19@gmail.com](mailto:vikashk.rawat19@gmail.com).
