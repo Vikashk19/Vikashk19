@@ -22,7 +22,7 @@ I turn messy data into **dashboards, insights & automations.**
 ---
 
 <details>
-<summary><strong>▸ Toolkit & Skills</strong></summary>
+<summary><strong>Toolkit &amp; Skills</strong></summary>
 <br>
 
 - **BI & Sheets:** Excel, Google Sheets, Apps Script, Power BI, PowerPoint
@@ -33,7 +33,7 @@ I turn messy data into **dashboards, insights & automations.**
 </details>
 
 <details>
-<summary><strong>▸ Experience & Education</strong></summary>
+<summary><strong>Experience &amp; Education</strong></summary>
 <br>
 
 - **Associate CS Internet (QA)** · *Sutherland Global Services* (`02/2024 – 07/2026`, past role)
